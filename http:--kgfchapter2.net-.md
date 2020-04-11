@@ -1,0 +1,3 @@
+As compared to  kgf. On the decrease strain. (From records furnished by Avon tires.) Contact Area The tire have to in the end give it is guide to the motorcycle thru a <a href="http://kgfchapter2.net/">KGF Chapter 2</a>  small area of rubber in contact with the floor, and so "contact patch place = vertical pressure ÷ average touch patch floor strain". This applies under ALL situations. The contact patch floor stress is NOT but, the same as the inflation pressure, as is on occasion claimed. 
+
+http://kgfchapter2.net/
